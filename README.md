@@ -11,7 +11,7 @@ Le **Assets Hub** est le centre de distribution souverain des ressources numéri
 ### 🧪 [ScienCurious Lab](sciencurious_lab/README.md)
 *IA éducative visuelle et souveraine sous le contrôle des enseignants.*
 - [Logo](sciencurious_lab/logo.png)
-- [Présentation](sciencurious_lab/presentation.md)
+- [Présentation](https://gitlab.com/kpihx/agents/-/blob/main/skills/k-context/references/sciencurious_lab.md) (real source: `.agents/skills/k-context/references/sciencurious_lab.md` — unplugged local symlink 2026-08-15)
 - [Visual](sciencurious_lab/visual.png)
 
 ---

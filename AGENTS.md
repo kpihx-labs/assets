@@ -24,6 +24,6 @@
 
 ## Evolution Rules
 
-- New asset → add to the matching sub-folder, update its `presentation.md`.
+- New asset → add to the matching sub-folder, update its presentation doc. The sciencurious_lab `presentation.md` local symlink was unplugged 2026-08-15 — reference the real source `sciencurious_lab.md` via its gitlab URL: `https://gitlab.com/kpihx/agents/-/blob/main/skills/k-context/references/sciencurious_lab.md`.
 - CI/CD → GitLab is the source of truth; GitHub is the mirror for public accessibility.
 - **Makefile is the standard task runner** — use `make push` for sync.
